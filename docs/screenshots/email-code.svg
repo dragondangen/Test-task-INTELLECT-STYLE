@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="177" viewBox="0 0 630 177" role="img" aria-labelledby="title desc">
+  <title id="title">Gmail access code screenshot</title>
+  <desc id="desc">Example Gmail message with an access code sent by Auth Module.</desc>
+  <rect width="630" height="177" fill="#ffffff"/>
+  <text x="67" y="43" fill="#202124" font-family="Arial, Helvetica, sans-serif" font-size="22">Your access code</text>
+  <rect x="251" y="27" width="78" height="18" rx="4" fill="#e8eaed"/>
+  <text x="255" y="40" fill="#3c4043" font-family="Arial, Helvetica, sans-serif" font-size="12">Входящие ×</text>
+  <circle cx="32" cy="90" r="20" fill="#160f27"/>
+  <text x="67" y="84" fill="#202124" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Auth Module</text>
+  <text x="67" y="104" fill="#5f6368" font-family="Arial, Helvetica, sans-serif" font-size="13">кому: мне</text>
+  <path d="M132 100l4 4 4-4" fill="none" stroke="#5f6368" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="67" y="130" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    Your access code is 243953. It expires at 2026-04-21T14:06:54.589559+00:00.
+  </text>
+</svg>

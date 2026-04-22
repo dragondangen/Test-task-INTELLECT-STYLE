@@ -1,0 +1,89 @@
+@AuthModule_HostAddress = http://localhost:5062
+@Email = edcftiz2@gmail.com
+@TelegramChatId = 1623003780
+@ChallengeId = 00000000-0000-0000-0000-000000000000
+@Code = 123456
+@AccessToken = paste_jwt_here
+@RefreshToken = paste_refresh_token_here
+@UserId = 00000000-0000-0000-0000-000000000000
+
+POST {{AuthModule_HostAddress}}/api/auth/email/request-code
+Content-Type: application/json
+
+{
+  "email": "{{Email}}"
+}
+
+###
+
+POST {{AuthModule_HostAddress}}/api/auth/email/verify
+Content-Type: application/json
+
+{
+  "challengeId": "{{ChallengeId}}",
+  "email": "{{Email}}",
+  "code": "{{Code}}"
+}
+
+###
+
+POST {{AuthModule_HostAddress}}/api/auth/telegram/request-code
+Content-Type: application/json
+
+{
+  "telegramChatId": {{TelegramChatId}},
+  "telegramUsername": "edcftiz2"
+}
+
+###
+
+GET {{AuthModule_HostAddress}}/api/auth/me
+Authorization: Bearer {{AccessToken}}
+Accept: application/json
+
+###
+
+POST {{AuthModule_HostAddress}}/api/auth/token/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{RefreshToken}}"
+}
+
+###
+
+POST {{AuthModule_HostAddress}}/api/auth/token/revoke
+Authorization: Bearer {{AccessToken}}
+Content-Type: application/json
+
+{
+  "refreshToken": "{{RefreshToken}}"
+}
+
+###
+
+POST {{AuthModule_HostAddress}}/api/telegram/poll-updates
+Authorization: Bearer {{AccessToken}}
+Accept: application/json
+
+###
+
+GET {{AuthModule_HostAddress}}/api/telegram/chats
+Authorization: Bearer {{AccessToken}}
+Accept: application/json
+
+###
+
+PUT {{AuthModule_HostAddress}}/api/admin/users/{{UserId}}/authorization-level
+Authorization: Bearer {{AccessToken}}
+Content-Type: application/json
+
+{
+  "authorizationLevel": "Admin"
+}
+
+###
+
+GET {{AuthModule_HostAddress}}/api/admin/audit-events?take=100
+Authorization: Bearer {{AccessToken}}
+Accept: application/json

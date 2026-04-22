@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-labelledby="title desc">
+  <title id="title">Telegram access code screenshot</title>
+  <desc id="desc">Example Telegram message with an access code sent by the authorization bot.</desc>
+  <rect width="300" height="80" fill="#0b1624"/>
+  <path d="M0 14Q0 0 14 0h256q14 0 14 14v48q0 14-14 14H0l8-10V14Z" fill="#14253a"/>
+  <text x="18" y="24" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    <tspan x="18" dy="0">Your access code is 526393. It expires at</tspan>
+    <tspan x="18" dy="20">2026-04-21T14:07:58.7778018+00:00.</tspan>
+  </text>
+  <text x="244" y="64" fill="#9fb0c1" font-family="Arial, Helvetica, sans-serif" font-size="12">16:58</text>
+</svg>
